@@ -43,13 +43,12 @@ export function About() {
                   I
                 </span>
                 {
-                  "'m a software engineer who cares about the parts of a product most people never see — the data models, the failure modes, the small decisions that decide whether a system ages gracefully."
+                 " I'm glad to see you and thx for following my channel, even though, I'm super suck in photography. I want to be a travel cinema photographer after graduating from school."
                 }
               </p>
               <p>
-                I work across the stack with TypeScript, React, and Next.js on the front, and
-                Node, Postgres, and the cloud behind it. I prefer clear interfaces over clever
-                ones, and I write code as if the next person to read it is tired and it is late.
+                Hello, it's me, Alan. My hobbies are hiking, chess, basketball, and photography. Honestly, I don't
+                go outside much. I like to talk to new friends from everywhere; if you see me anywhere, you can talk to me.
               </p>
               <p className="font-serif text-2xl italic leading-snug text-ivory">
                 {'"Good software, like a well-built street, should still be standing in the rain."'}
