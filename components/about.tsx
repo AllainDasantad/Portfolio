@@ -32,7 +32,7 @@ export function About() {
               <div aria-hidden="true" className="absolute inset-0 ring-1 ring-inset ring-ivory/10" />
             </figure>
             <figcaption className="mt-4 font-mono text-[10px] uppercase tracking-[0.25em] text-fog/70">
-              Fig. 1 — View from the study, 23:47
+              Fig. 1 - View from the study, 23:47
             </figcaption>
           </Reveal>
 
