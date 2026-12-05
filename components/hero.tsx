@@ -51,21 +51,27 @@ export function Hero() {
 
       <div className="relative mx-auto w-full max-w-6xl px-6 pb-20 md:px-10 md:pb-28">
         <p className="hero-fade font-mono text-[11px] uppercase tracking-[0.3em] text-brass">
-          Software Engineer · Journal No. 01
+          Full-time traveller & Cybersecurity
         </p>
         <h1
           id="hero-title"
           className="hero-fade mt-6 max-w-3xl font-serif text-5xl font-light leading-[1.05] text-balance text-ivory md:text-7xl lg:text-8xl"
           style={{ animationDelay: '200ms' }}
         >
-          Allain Dasantad
+          Allan Dasantad
         </h1>
         <p
           className="hero-fade mt-6 max-w-xl font-serif text-xl italic leading-relaxed text-pretty text-ivory/80 md:text-2xl"
           style={{ animationDelay: '500ms' }}
         >
-          I build quiet, durable software — the kind that keeps the lamps lit long after
-          everyone has gone home.
+          Remember, even the strongest souls get exhausted. The strongest human beings, the ones who laugh the loudest and hope the hardest, 
+          the ones who are always there for others, those souls often need people for them. So, please check on your kind friends. Check
+          on the people in your life who are tender, the ones who are always open to give so much of who they are for those who need it. Check
+          on the people in your life who love with every ounce of their being, who feel deeply and care deeply, and try to fix and mend
+          and make sure that those around them are okay. Please, just check on the people in your life who are brave, who are soft for this world.
+          Check on the people in your life who protect others at all costs because those souls need protecting, too.
+          Those souls need to be reminded that they deserve the love they keep giving to everyone else. 
+        
         </p>
         <a
           href="#about"
