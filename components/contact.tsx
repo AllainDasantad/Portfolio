@@ -19,9 +19,6 @@ export function Contact() {
       />
       <div className="relative mx-auto max-w-4xl px-6 text-center md:px-10">
         <Reveal>
-          <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-brass">
-            IV. Correspondence
-          </p>
           <h2
             id="contact-title"
             className="mt-6 font-serif text-5xl font-light leading-tight text-balance text-ivory md:text-7xl"
@@ -29,8 +26,7 @@ export function Contact() {
             Leave a letter at the door.
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-pretty text-ivory/75">
-            Whether it is a project, a role, or a question about something I have built, I read
-            every message and reply with care.
+            For sponsors and making friends. I hope you enjoy my video.
           </p>
         </Reveal>
 
